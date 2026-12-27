@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>César</title>
+</head>
+<body>
+  <h1>Cifrado César</h1>
+
+  <textarea id="mensaje" rows="3" cols="40">ATAQUE AL AMANECER</textarea>
+
+  <p>
+    <label>Corrimiento:
+      <input id="clave" type="range" min="0" max="26" value="3">
+    </label>
+    <span id="valor">3</span>
+  </p>
+
+  <p>
+    <label><input type="radio" name="modo" value="cifrar" checked> Cifrar</label>
+    <label><input type="radio" name="modo" value="descifrar"> Descifrar</label>
+  </p>
+
+  <p id="salida"></p>
+
+  <script src="cesar.js"></script>
+</body>
+</html>
